@@ -1,0 +1,847 @@
+[
+    {
+        "id": "e8ba42b9a4eac5d7",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "01fd16b6e4cb7074",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "70536a9cf5f2aaac",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "86d468b4148d76ff",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "fcd6d0c0a0a330a4",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a89ffe7348f84690",
+        "type": "ui_group",
+        "name": "Smart Home",
+        "tab": "fcd6d0c0a0a330a4",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8cc2554acd913a3b",
+        "type": "mqtt in",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "topic": "iot2026/mustafa/smarthome/room1/data",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "01fd16b6e4cb7074",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 160,
+        "wires": [
+            [
+                "0d4bce63dd58c337",
+                "e8eead2241197911",
+                "c3e4377c7d9e6781",
+                "98bfe2b0c5df9f41",
+                "7ec62fb518be0246",
+                "3758e47b991bc37a",
+                "d75bbb82423db8ce",
+                "cdd998044c249deb"
+            ]
+        ]
+    },
+    {
+        "id": "0d4bce63dd58c337",
+        "type": "debug",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "fd7e086a4b93e0ec",
+        "type": "ui_text",
+        "z": "e8ba42b9a4eac5d7",
+        "group": "a89ffe7348f84690",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Temperature",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1310,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "e8eead2241197911",
+        "type": "change",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.temp",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 940,
+        "y": 100,
+        "wires": [
+            [
+                "fd7e086a4b93e0ec"
+            ]
+        ]
+    },
+    {
+        "id": "c3e4377c7d9e6781",
+        "type": "change",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.hum",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 940,
+        "y": 160,
+        "wires": [
+            [
+                "2afcc9dca96e24ed"
+            ]
+        ]
+    },
+    {
+        "id": "2afcc9dca96e24ed",
+        "type": "ui_text",
+        "z": "e8ba42b9a4eac5d7",
+        "group": "a89ffe7348f84690",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Humidity",
+        "format": "{{msg.payload}} %",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1300,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "98bfe2b0c5df9f41",
+        "type": "change",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.light",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 940,
+        "y": 220,
+        "wires": [
+            [
+                "b3b2248a4854af56"
+            ]
+        ]
+    },
+    {
+        "id": "b3b2248a4854af56",
+        "type": "ui_text",
+        "z": "e8ba42b9a4eac5d7",
+        "group": "a89ffe7348f84690",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Light",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "ae5636d16fccf2f5",
+        "type": "ui_text",
+        "z": "e8ba42b9a4eac5d7",
+        "group": "a89ffe7348f84690",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Motion",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "7ec62fb518be0246",
+        "type": "change",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.motion",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 940,
+        "y": 280,
+        "wires": [
+            [
+                "ae5636d16fccf2f5"
+            ]
+        ]
+    },
+    {
+        "id": "8644542e8a8a103b",
+        "type": "ui_button",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "ON",
+        "tooltip": "",
+        "color": "green",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "ON",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 1090,
+        "y": 520,
+        "wires": [
+            [
+                "028e38e88b580f91"
+            ]
+        ]
+    },
+    {
+        "id": "27f709bc0a78a939",
+        "type": "ui_button",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "OFF",
+        "tooltip": "",
+        "color": "red",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "OFF",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 1090,
+        "y": 580,
+        "wires": [
+            [
+                "028e38e88b580f91"
+            ]
+        ]
+    },
+    {
+        "id": "b206b1c029f48c33",
+        "type": "ui_button",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "AUTO",
+        "tooltip": "",
+        "color": "blue",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "AUTO",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 1090,
+        "y": 640,
+        "wires": [
+            [
+                "028e38e88b580f91"
+            ]
+        ]
+    },
+    {
+        "id": "028e38e88b580f91",
+        "type": "mqtt out",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "topic": "iot2026/mustafa/smarthome/room1/cmd",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "01fd16b6e4cb7074",
+        "x": 1440,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "b204d337af5f9446",
+        "type": "inject",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "24",
+        "payloadType": "num",
+        "x": 190,
+        "y": 640,
+        "wires": [
+            [
+                "3553867c8aa16754",
+                "b1fa43e892ea90c9",
+                "ce5b30a01b80b80a"
+            ]
+        ]
+    },
+    {
+        "id": "3553867c8aa16754",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "temp sim",
+        "func": "const now = Date.now();\nconst points = [];\nconst HOURS = 24;\n\nfor (let i = HOURS; i >= 0; i--) {\n    const ts = now - i * 3600 * 1000;\n    const hourOfDay = new Date(ts).getHours();\n    // Base 21.5 C, +/-3.5 C daily swing, warmest around 15:00\n    const daily = 21.5 + 3.5 * Math.sin(((hourOfDay - 9) / 24) * 2 * Math.PI);\n    const noise = (Math.random() - 0.5) * 0.6;\n    points.push({ x: ts, y: Math.round((daily + noise) * 10) / 10 });\n}\n\nmsg.payload = [{\n    series: [\"Temperature (simulated)\"],\n    data: [points],\n    labels: [\"\"]\n}];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 500,
+        "wires": [
+            [
+                "1a06f387c097f92f"
+            ]
+        ]
+    },
+    {
+        "id": "1a06f387c097f92f",
+        "type": "ui_chart",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "label": "Temperature – Simulated 24h + Live",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "15",
+        "ymax": "28",
+        "removeOlder": "24",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 830,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3758e47b991bc37a",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "temp live",
+        "func": "msg.topic = \"Temperature (live)\";\nmsg.payload = Number(msg.payload.temp);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 440,
+        "wires": [
+            [
+                "1a06f387c097f92f",
+                "1b90f162b998d33e"
+            ]
+        ]
+    },
+    {
+        "id": "1b90f162b998d33e",
+        "type": "debug",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "debug temp",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "20ecb693459dfe1b",
+        "type": "ui_chart",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "label": "Humidity – 24h + Live",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": "24",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 800,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "28987c4ab31eb237",
+        "type": "ui_chart",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "",
+        "group": "a89ffe7348f84690",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "label": "Light – 24h + Live",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "4095",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 790,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b1fa43e892ea90c9",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "hum sim",
+        "func": "const now = Date.now();\nconst points = [];\nfor (let i = 144; i >= 0; i--) {\n    const t = now - i * 10 * 60 * 1000;\n    const d = new Date(t);\n    const h = d.getHours() + d.getMinutes() / 60;\n    let v = 50 + 10 * Math.sin(((h - 23) / 24) * 2 * Math.PI) + (Math.random() * 3 - 1.5);\n    points.push({ x: t, y: Math.round(v * 10) / 10 });\n}\nmsg.payload = [{\n    series: [\"Humidity (simulated)\"],\n    data: [points],\n    labels: [\"\"]\n}];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 660,
+        "wires": [
+            [
+                "20ecb693459dfe1b"
+            ]
+        ]
+    },
+    {
+        "id": "d75bbb82423db8ce",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "hum  live",
+        "func": "const data = typeof msg.payload === \"string\" ? JSON.parse(msg.payload) : msg.payload;\nconst v = Number(data.hum);\nif (!Number.isFinite(v)) { return null; }\nmsg.topic = \"Humidity (live)\";\nmsg.payload = v;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 600,
+        "wires": [
+            [
+                "20ecb693459dfe1b",
+                "41da1534def853c5"
+            ]
+        ]
+    },
+    {
+        "id": "ce5b30a01b80b80a",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "light sim",
+        "func": "const now = Date.now();\nconst points = [];\nfor (let i = 144; i >= 0; i--) {\n    const t = now - i * 10 * 60 * 1000;\n    const d = new Date(t);\n    const h = d.getHours() + d.getMinutes() / 60;\n    const day = (h >= 6 && h <= 18) ? Math.sin(((h - 6) / 12) * Math.PI) : 0;\n    let v = 4063 - day * 3300 + (Math.random() * 100 - 50);\n    v = Math.max(0, Math.min(4095, Math.round(v)));\n    points.push({ x: t, y: v });\n}\nmsg.payload = [{\n    series: [\"Light (simulated)\"],\n    data: [points],\n    labels: [\"\"]\n}];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 820,
+        "wires": [
+            [
+                "28987c4ab31eb237"
+            ]
+        ]
+    },
+    {
+        "id": "cdd998044c249deb",
+        "type": "function",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "light live",
+        "func": "const data = typeof msg.payload === \"string\" ? JSON.parse(msg.payload) : msg.payload;\nconst v = Number(data.light);\nif (!Number.isFinite(v)) { return null; }\nmsg.topic = \"Light (live)\";\nmsg.payload = v;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 760,
+        "wires": [
+            [
+                "28987c4ab31eb237",
+                "b87889c6a50e08cc"
+            ]
+        ]
+    },
+    {
+        "id": "41da1534def853c5",
+        "type": "debug",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "debug hum",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "b87889c6a50e08cc",
+        "type": "debug",
+        "z": "e8ba42b9a4eac5d7",
+        "name": "debug light",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "b3f90d79ee22f301",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
